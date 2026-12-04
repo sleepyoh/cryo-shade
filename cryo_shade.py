@@ -23,7 +23,7 @@ EFFECTS = ["Prismo", "Breathe", "Steady", "Neon", "Tail", "Colorful tail",
            "Stream", "Reaction", "Heartbeat", "Off"]
 STEADY, OFF = 2, 9
 STEADY_SLOT = 1  # the color slot Steady uses (confirmed on the mouse)
-HIDDEN = (4, 5)  # the tail effects only pulse on this mouse
+HIDDEN = (4, 5, 8)  # on this mouse the tail effects only pulse and Heartbeat turns the LED off
 
 
 def reg_to_dpi(reg):
