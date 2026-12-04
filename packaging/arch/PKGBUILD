@@ -1,0 +1,27 @@
+# Maintainer: sleepyoh
+pkgname=cryo-shade
+pkgver=r3.12a1450
+pkgrel=1
+pkgdesc="DPI and LED settings for the Cryo Shade gaming mouse"
+arch=(any)
+url="https://github.com/sleepyoh/cryo-shade"
+license=(MIT)
+depends=(python pyside6)
+makedepends=(git)
+source=("$pkgname::git+https://github.com/sleepyoh/cryo-shade.git")
+sha256sums=('SKIP')
+
+# Commit count and hash, e.g. r12.abc1234
+pkgver() {
+  cd "$pkgname"
+  printf 'r%s.%s' "$(git rev-list --count HEAD)" "$(git rev-parse --short HEAD)"
+}
+
+package() {
+  cd "$pkgname"
+  install -Dm755 cryo_shade.py "$pkgdir/usr/bin/cryo-shade"
+  install -Dm644 cryo-shade.desktop "$pkgdir/usr/share/applications/cryo-shade.desktop"
+  install -Dm644 cryo-shade.svg "$pkgdir/usr/share/icons/hicolor/scalable/apps/cryo-shade.svg"
+  install -Dm644 70-cryo-shade.rules "$pkgdir/usr/lib/udev/rules.d/70-cryo-shade.rules"
+  install -Dm644 LICENSE "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
+}
