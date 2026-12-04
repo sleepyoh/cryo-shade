@@ -1,0 +1,39 @@
+Device: /dev/hidraw1
+
+Reply to open 1 (64 bytes)
+  00: 04 a0 01 00 00 0a 26 00 00 00 00 00 00 00 00 00
+  16: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  32: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  48: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+
+Reply to open 2 (64 bytes)
+  00: 04 a0 01 00 00 0a 26 00 00 00 00 00 00 00 00 00
+  16: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  32: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  48: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+
+Reply to read (64 bytes)
+  00: 04 a0 01 01 01 02 a5 02 7f 00 09 09 00 12 12 00
+  16: 1b 1b 00 37 37 00 4a 4a 00 bb bb 00 bc bc 00 00
+  32: 00 03 1b 0c a5 09 00 00 01 00 ff 00 00 00 ff 00
+  48: 00 00 ff ff 00 ff ff ff 00 00 ff ff ff ff ff 00
+
+Reply to read (64 bytes)
+  00: 04 a0 01 01 02 02 a5 00 00 00 00 00 00 00 00 00
+  16: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  32: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  48: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+
+Settings frame: YES, button frame: YES
+
+Decoded using the Aqirys protocol:
+  Active DPI step: 3, step mask: 01111111
+  Step 1: 450 DPI? (raw 00 09 09)
+  Step 2: 900 DPI? (raw 00 12 12)
+  Step 3: 1350 DPI? (raw 00 1b 1b) <- active
+  Step 4: 2750 DPI? (raw 00 37 37)
+  Step 5: 3700 DPI? (raw 00 4a 4a)
+  Step 6: 9350 DPI? (raw 00 bb bb)
+  Step 7: 9400 DPI? (raw 00 bc bc)
+  Polling rate: 1000 Hz (raw 03)
+  LED: LED OFF, speed 0, brightness 0

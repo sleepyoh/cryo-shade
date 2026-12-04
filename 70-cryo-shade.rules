@@ -1,0 +1,2 @@
+# Lets the logged-in user configure the mouse without root
+KERNEL=="hidraw*", ATTRS{idVendor}=="2ea8", ATTRS{idProduct}=="2203", TAG+="uaccess"

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Cryo Shade
+GenericName=Mouse Settings
+Comment=Change DPI and LED settings on the Cryo Shade mouse
+Exec=cryo-shade
+Icon=cryo-shade
+Terminal=false
+Categories=Settings;HardwareSettings;
+Keywords=mouse;dpi;led;rgb;
