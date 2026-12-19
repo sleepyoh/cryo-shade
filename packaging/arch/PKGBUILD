@@ -8,7 +8,7 @@ url="https://github.com/sleepyoh/cryo-shade"
 license=(MIT)
 depends=(python pyside6)
 makedepends=(git)
-source=("$pkgname::git+https://github.com/sleepyoh/cryo-shade.git")
+source=("$pkgname::git+https://github.com/sleepyoh/cryo-shade")
 sha256sums=('SKIP')
 
 # Commit count and hash, e.g. r12.abc1234
