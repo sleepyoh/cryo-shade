@@ -5,9 +5,19 @@
 A small program for changing DPI and LED settings on the Cryo Shade gaming mouse.
 The mouse shows up in `lsusb` as `2ea8:2203 Wings Tech Gaming Mouse`.
 
+*På svenska: ändra DPI och LED-belysning på Cryo Shade-musen i Linux.*
+
+![The Cryo Shade window](docs/screenshot.png)
+
 - DPI for each of the 7 steps, and which steps the DPI button stops on
 - LED effect, speed, brightness and colors
 - Settings are stored in the mouse, so the program doesn't need to keep running
+
+## About this project
+
+I made this for my own mouse, with Claude (an AI agent) writing most of the code. It's tested on
+that one mouse. I'm sharing it in case someone else has the same one, but I can't promise support.
+Forks are welcome.
 
 ## Install
 
