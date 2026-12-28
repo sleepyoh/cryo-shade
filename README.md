@@ -15,7 +15,7 @@ The mouse shows up in `lsusb` as `2ea8:2203 Wings Tech Gaming Mouse`.
 
 ## About this project
 
-I made this for my own mouse, with Claude (an AI agent) writing most of the code. It's tested on
+I made this for my own mouse, heavily assisted by Claude (an AI agent). It's tested on
 that one mouse. I'm sharing it in case someone else has the same one, but I can't promise support.
 Forks are welcome.
 
